@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/projects/boyfriend",
+      "destination": "/projects/ai-matchmaker",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/projects/ai-matchmaker",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, noimageindex"
+        }
+      ]
+    },
+    {
+      "source": "/images/(ai-matchmaker-overview|profile-editor|match-introduction|standards-calculator).webp",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, noimageindex"
+        }
+      ]
+    }
+  ]
+}

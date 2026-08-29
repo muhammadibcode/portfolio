@@ -28,9 +28,13 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `bumble-analysis.png` | Case study | 1200×auto | Voting behavior analysis from your strategy doc |
 | `bumble-strategy.png` | Case study | 1200×auto | Above/below fold strategy visual |
 | `bumble-features.png` | Case study | 1200×auto | Interest badges, Spotify integration |
-| `boyfriend-hero.png` | Homepage card + Case study | 1200×750px | Landing page or brand overview |
-| `boyfriend-marketing.png` | Case study | 1200×auto | Your poster designs (Monogamy, Grindr) |
-| `boyfriend-product.png` | Case study | 1200×auto | App interface screenshots |
+| `ai-matchmaker-overview.webp` | AI Matchmaker case study | 1200×auto | Landing page / core proposition |
+| `profile-editor.webp` | AI Matchmaker case study | 1200×auto | Profile inputs |
+| `match-introduction.webp` | AI Matchmaker case study | 1200×auto | Weekly introduction email |
+| `standards-calculator.webp` | AI Matchmaker case study | 1200×auto | Shareable standards calculator |
+
+> The AI Matchmaker homepage card deliberately uses an abstract inline SVG rather than
+> a screenshot, so no product branding appears on an indexable page. See "Search indexing" below.
 
 ### Image Tips
 
@@ -92,14 +96,36 @@ Follow the prompts to deploy.
 │       ├── globals.css  # Global styles
 │       ├── layout.tsx   # Root layout
 │       ├── page.tsx     # Homepage
+│       ├── robots.ts    # robots.txt (allows everything)
+│       ├── sitemap.ts   # sitemap.xml (indexable routes only)
 │       └── projects/
 │           ├── shroomy/page.tsx
 │           ├── bumble/page.tsx
-│           └── boyfriend/page.tsx
+│           └── ai-matchmaker/
+│               ├── page.tsx      # server component: metadata + noindex
+│               └── CaseStudy.tsx # client component: content + lightbox
 ├── next.config.js
+├── vercel.json          # legacy redirect + X-Robots-Tag headers
 ├── package.json
 └── README.md
 ```
+
+## Search indexing
+
+The site is indexable by default (`robots: { index: true, follow: true }` in
+`src/app/layout.tsx`). One route is deliberately excluded:
+
+- **`/projects/ai-matchmaker`** names the product, so it ships
+  `<meta name="robots" content="noindex, noimageindex">` plus the matching
+  `googlebot` tag, set server-side in `page.tsx` and baked into the exported HTML.
+- It is left out of `sitemap.ts`, and `robots.ts` disallows nothing — crawlers must be
+  able to fetch the page to read the noindex.
+- `vercel.json` adds an `X-Robots-Tag: noindex, noimageindex` header for that route and
+  for its four screenshots, and permanently redirects the old `/projects/boyfriend` URL.
+
+Its screenshots are referenced only from that route. Keep it that way: don't reference
+`ai-matchmaker-overview`, `profile-editor`, `match-introduction` or
+`standards-calculator` from the homepage or any other indexable page.
 
 ## Notes
 

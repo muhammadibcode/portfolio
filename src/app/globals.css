@@ -363,32 +363,35 @@ img {
   }
 }
 
-/* Poster Grid for Boyfriend */
-.poster-grid .poster-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--spacing-md);
+/* Abstract card mark, for projects shown without a screenshot */
+.project-mark {
+  width: 100%;
+  max-width: 460px;
+  max-height: 100%;
+  height: auto;
 }
 
-.poster-grid .poster-row img {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
+.project-mark line {
+  stroke: var(--color-text);
+  stroke-width: 1.5;
+}
+
+.project-mark-pool circle {
+  fill: #d8d8d8;
+}
+
+.project-mark-node {
+  fill: var(--color-text);
+}
+
+/* Metrics with longer values and labels */
+.metrics-grid--wide {
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: var(--spacing-lg);
 }
 
 @media (max-width: 640px) {
-  .poster-grid .poster-row {
+  .metrics-grid--wide {
     grid-template-columns: 1fr;
   }
-}
-
-/* Boyfriend card image handling */
-.boyfriend-wrapper {
-  background-color: #1a1a1a;
-}
-
-.boyfriend-wrapper img {
-  max-height: 280px;
-  width: auto;
-  object-fit: contain;
 }

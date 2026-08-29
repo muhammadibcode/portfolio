@@ -74,7 +74,7 @@ export default function BumbleProject() {
 
         <footer className="footer">
           <Link href="/projects/shroomy">← Previous: Shroomy</Link>
-          <Link href="/projects/boyfriend">Next: Boyfriend →</Link>
+          <Link href="/">Back to all projects →</Link>
         </footer>
       </div>
 
