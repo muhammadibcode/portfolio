@@ -363,35 +363,3 @@ img {
   }
 }
 
-/* Abstract card mark, for projects shown without a screenshot */
-.project-mark {
-  width: 100%;
-  max-width: 460px;
-  max-height: 100%;
-  height: auto;
-}
-
-.project-mark line {
-  stroke: var(--color-text);
-  stroke-width: 1.5;
-}
-
-.project-mark-pool circle {
-  fill: #d8d8d8;
-}
-
-.project-mark-node {
-  fill: var(--color-text);
-}
-
-/* Metrics with longer values and labels */
-.metrics-grid--wide {
-  grid-template-columns: repeat(2, 1fr);
-  margin-bottom: var(--spacing-lg);
-}
-
-@media (max-width: 640px) {
-  .metrics-grid--wide {
-    grid-template-columns: 1fr;
-  }
-}

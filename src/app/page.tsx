@@ -64,31 +64,10 @@ export default function Home() {
         <div className="project-grid">
           <Link href="/projects/ai-matchmaker" className="project-card">
             <div className="project-image-wrapper">
-              <svg className="project-mark" viewBox="0 0 360 220" aria-hidden="true">
-                <line x1="110" y1="85" x2="250" y2="135" />
-                <g className="project-mark-pool">
-                  <circle cx="40" cy="35" r="5" />
-                  <circle cx="110" cy="35" r="5" />
-                  <circle cx="180" cy="35" r="5" />
-                  <circle cx="250" cy="35" r="5" />
-                  <circle cx="320" cy="35" r="5" />
-                  <circle cx="40" cy="85" r="5" />
-                  <circle cx="180" cy="85" r="5" />
-                  <circle cx="250" cy="85" r="5" />
-                  <circle cx="320" cy="85" r="5" />
-                  <circle cx="40" cy="135" r="5" />
-                  <circle cx="110" cy="135" r="5" />
-                  <circle cx="180" cy="135" r="5" />
-                  <circle cx="320" cy="135" r="5" />
-                  <circle cx="40" cy="185" r="5" />
-                  <circle cx="110" cy="185" r="5" />
-                  <circle cx="180" cy="185" r="5" />
-                  <circle cx="250" cy="185" r="5" />
-                  <circle cx="320" cy="185" r="5" />
-                </g>
-                <circle className="project-mark-node" cx="110" cy="85" r="11" />
-                <circle className="project-mark-node" cx="250" cy="135" r="11" />
-              </svg>
+              <img
+                src="/images/ai-matchmaker-overview.webp"
+                alt="Matchmaking app showing a member profile and the interest confirmation screen"
+              />
             </div>
             <h3 className="project-title">AI Matchmaker</h3>
             <p className="project-meta">Solo Founder · Live</p>

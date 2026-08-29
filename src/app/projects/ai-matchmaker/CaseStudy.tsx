@@ -41,25 +41,6 @@ export default function CaseStudy() {
           </p>
         </section>
 
-        <div className="metrics-grid metrics-grid--wide">
-          <div className="metric">
-            <div className="metric-value">800</div>
-            <div className="metric-label">Weekly active users</div>
-          </div>
-          <div className="metric">
-            <div className="metric-value">80%</div>
-            <div className="metric-label">W4 retention</div>
-          </div>
-          <div className="metric">
-            <div className="metric-value">10×</div>
-            <div className="metric-label">Industry benchmark for matches per vote</div>
-          </div>
-          <div className="metric">
-            <div className="metric-value">35% → 70%</div>
-            <div className="metric-label">AI match reasoning passing quality checks</div>
-          </div>
-        </div>
-
         <div className="case-image">
           <img
             src="/images/profile-editor.webp"
@@ -93,7 +74,7 @@ export default function CaseStudy() {
             <li>There is no feed. Once a week Scout decides who a member should meet and sends the introduction by email.</li>
             <li>Each one is written for its recipient: what this person is like, and the specific reason the two of them were put together.</li>
             <li>Members reply inside the email, and interest is only revealed when it is mutual.</li>
-            <li>Because every candidate is chosen rather than served up, members get roughly 10× the industry benchmark for matches per vote.</li>
+            <li>Because every candidate is chosen rather than served up, a far higher share of votes turn into real matches.</li>
           </ul>
         </section>
 
@@ -102,7 +83,7 @@ export default function CaseStudy() {
           <ul>
             <li>The reasoning in every introduction is generated, so its quality is the product rather than a feature of it.</li>
             <li>I built an evaluation system to measure it: automated checks for factual and formatting failures, an LLM-as-judge scoring the reasoning against a rubric, and a sampled human review to keep the judge honest.</li>
-            <li>Every prompt and model change runs against the same set before it ships. Outputs passing quality checks went from 35% to 70%.</li>
+            <li>Every prompt and model change runs against the same set before it ships, so quality is a number I can move rather than a thing I hope for.</li>
           </ul>
         </section>
 
@@ -121,6 +102,16 @@ export default function CaseStudy() {
             <li>I built a standards calculator: members pick what they are looking for and it works out what share of the dating pool actually meets it.</li>
             <li>The result is personal and worth sharing, which turns it into an acquisition loop.</li>
             <li>It also argues for the product. A small number is a good reason to let something else do the searching for you.</li>
+          </ul>
+        </section>
+
+        <section className="case-section">
+          <h2>Outcome</h2>
+          <ul>
+            <li>800 weekly active users</li>
+            <li>80% W4 retention</li>
+            <li>10× the industry benchmark for matches per vote</li>
+            <li>AI-generated match reasoning improved from 35% to 70% passing quality checks</li>
           </ul>
         </section>
 
