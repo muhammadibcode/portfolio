@@ -28,10 +28,13 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `bumble-analysis.png` | Case study | 1200×auto | Voting behavior analysis from your strategy doc |
 | `bumble-strategy.png` | Case study | 1200×auto | Above/below fold strategy visual |
 | `bumble-features.png` | Case study | 1200×auto | Interest badges, Spotify integration |
-| `ai-matchmaker-overview.webp` | Homepage card + case study | 1200×auto | Landing page, shortlist and introduction / core proposition |
-| `profile-editor.webp` | Scout case study | 1200×auto | Profile inputs |
-| `match-introduction.webp` | Scout case study | 1200×auto | Weekly introduction email |
-| `standards-calculator.webp` | Scout case study | 1200×auto | Shareable standards calculator |
+| `scout-voting-hub.webp` | Homepage card + Scout case study (hero) | 2726×3536 (shown at 1363×1768) | The voting hub |
+| `scout-emails.webp` | Scout case study | 2726×3136 (shown at 1363×1568) | Weekly email, reminder and match email |
+| `scout-profile-editor.webp` | Scout case study | 2726×3536 (shown at 1363×1768) | The profile editor |
+| `scout-standards-calculator.webp` | Scout case study | 2726×3514 (shown at 1363×1757) | The standards calculator |
+
+The four Scout images are 2× boards on their own `#181818` ground. They use the
+`.case-image--board` modifier, which drops the grey card, padding and rounded corners.
 
 ### Image Tips
 
@@ -120,7 +123,7 @@ The site is indexable by default (`robots: { index: true, follow: true }` in
 - `vercel.json` adds an `X-Robots-Tag: noindex, noimageindex` header for that route and
   for its four screenshots, and permanently redirects the old `/projects/boyfriend` URL.
 
-`ai-matchmaker-overview.webp` is also used on the homepage card, which is indexable. The
+`scout-voting-hub.webp` is also used on the homepage card, which is indexable. The
 homepage now names the product: the experience list links to https://helloscout.app and
 the project card is titled Scout. `vercel.json` still serves the image with
 `X-Robots-Tag: noindex, noimageindex` so it stays out of image search, and the case study

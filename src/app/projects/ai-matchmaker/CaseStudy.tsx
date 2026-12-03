@@ -20,13 +20,16 @@ export default function CaseStudy() {
           <p className="case-subtitle">AI Matchmaker</p>
         </header>
 
-        <div className="case-image">
+        <div className="case-image case-image--board">
           <img
-            src="/images/ai-matchmaker-overview.webp"
-            alt="Scout landing page, a member's shortlist with the most compatible profile, and the written reason for the match with interested or not for me buttons"
-            onClick={() => setLightboxSrc('/images/ai-matchmaker-overview.webp')}
+            src="/images/scout-voting-hub.webp"
+            alt="Scout's voting hub. A profile card labelled Most compatible, with a written note, a list of the member's criteria it meets, a message from the other man and a Match button. Beside it, a shortlist card, a sheet for sending a message after saying yes, and a match screen."
+            width={1363}
+            height={1768}
+            onClick={() => setLightboxSrc('/images/scout-voting-hub.webp')}
           />
-          <p className="case-image-caption">A matchmaking service, not a feed to browse</p>
+          <p className="case-image-caption">The voting hub: one man at a time, each with the reasoning behind him.</p>
+          <p className="case-image-caption">The people shown are AI-generated and the profiles are fictional. No real members appear.</p>
         </div>
 
         <section className="case-section">
@@ -41,13 +44,16 @@ export default function CaseStudy() {
           </p>
         </section>
 
-        <div className="case-image">
+        <div className="case-image case-image--board">
           <img
-            src="/images/profile-editor.webp"
-            alt="Profile editor with photos, free-text answers for the matchmaker, a section for friends to describe you, and the matchmaker's own read of the member"
-            onClick={() => setLightboxSrc('/images/profile-editor.webp')}
+            src="/images/scout-profile-editor.webp"
+            alt="Scout's profile editor. Six photos and a progress bar. A ranked list of what the member wants, split into Most important and Nice to have. A sheet for keeping one item private. A section showing how the matchmaker reads him, with items he has kept private."
+            width={1363}
+            height={1768}
+            loading="lazy"
+            onClick={() => setLightboxSrc('/images/scout-profile-editor.webp')}
           />
-          <p className="case-image-caption">Profiles are written for the matchmaker, not for display</p>
+          <p className="case-image-caption">Members rank what matters, and see and control what the matchmaker has learned about them.</p>
         </div>
 
         <section className="case-section">
@@ -59,11 +65,14 @@ export default function CaseStudy() {
           </ul>
         </section>
 
-        <div className="case-image">
+        <div className="case-image case-image--board">
           <img
-            src="/images/match-introduction.webp"
-            alt="Weekly introduction email with photos, a written reason the two members were matched, and interested or not for me buttons"
-            onClick={() => setLightboxSrc('/images/match-introduction.webp')}
+            src="/images/scout-emails.webp"
+            alt="Scout's emails. The weekly email with one introduction, four photos, a written reason and two buttons. Its shortlist of two more men with one button. A reminder email with three photos. A match email with phone numbers and WhatsApp buttons."
+            width={1363}
+            height={1568}
+            loading="lazy"
+            onClick={() => setLightboxSrc('/images/scout-emails.webp')}
           />
           <p className="case-image-caption">One introduction a week, with the reasoning and the shortlist behind it</p>
         </div>
@@ -73,7 +82,8 @@ export default function CaseStudy() {
           <ul>
             <li>There is no feed. Once a week Scout decides who a member should meet and sends the introduction by email.</li>
             <li>Each one is written for its recipient: what this person is like, and the specific reason the two of them were put together.</li>
-            <li>Members reply inside the email, and interest is only revealed when it is mutual.</li>
+            <li>Members can answer from the email, or in the voting hub: a web page that shows the introduction and the shortlist one card at a time.</li>
+            <li>A yes is shown to the other man. A no never is.</li>
             <li>Because every candidate is chosen rather than served up, a far higher share of votes turn into real matches.</li>
           </ul>
         </section>
@@ -87,11 +97,14 @@ export default function CaseStudy() {
           </ul>
         </section>
 
-        <div className="case-image">
+        <div className="case-image case-image--board">
           <img
-            src="/images/standards-calculator.webp"
-            alt="Standards calculator with preference sliders and a shareable result showing what share of the dating pool matches"
-            onClick={() => setLightboxSrc('/images/standards-calculator.webp')}
+            src="/images/scout-standards-calculator.webp"
+            alt="The standards calculator. A form of preference sliders. A result showing that 5.0% of gay men in London meet the chosen standards, with the cost of each requirement. A Manchester result with a waitlist form."
+            width={1363}
+            height={1757}
+            loading="lazy"
+            onClick={() => setLightboxSrc('/images/scout-standards-calculator.webp')}
           />
           <p className="case-image-caption">The standards calculator: a shareable result that feeds the core product</p>
         </div>

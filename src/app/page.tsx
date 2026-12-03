@@ -65,8 +65,8 @@ export default function Home() {
           <Link href="/projects/ai-matchmaker" className="project-card">
             <div className="project-image-wrapper">
               <img
-                src="/images/ai-matchmaker-overview.webp"
-                alt="Scout landing page, a member's shortlist, and the written reason for the match"
+                src="/images/scout-voting-hub.webp"
+                alt="Scout's voting hub: a profile card labelled Most compatible with a written note, a shortlist card, and a match screen"
               />
             </div>
             <h3 className="project-title">Scout</h3>
