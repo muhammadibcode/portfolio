@@ -59,8 +59,8 @@ export default function CaseStudy() {
           <h2>Rich inputs, not swipes</h2>
           <ul>
             <li>Scout doesn't use fixed profiles. Instead the AI collects data on a user and organises it, and then uses this to determine who to match with whom, and to express the reason for the match.</li>
-            <li>Evals are used to keep an eye on the quality and accuracy of expressed reasons for a match.</li>
-            <li>We also allow users to ask friends to describe them, to improve the quality of the signal we have. This also serves as a product growth tool.</li>
+            <li>I use evals to keep an eye on the quality and accuracy of expressed reasons for a match.</li>
+            <li>I also allow users to ask friends to describe them, to improve the quality of the signal Scout has. This also serves as a product growth tool.</li>
             <li>In the profile editor members can read about what the AI has understood and inferred about them. Users can control what the AI can share with others, versus what should only privately be factored in when determining who to match them with. This way users can share personal details that are important for matchmaking, without worrying about these being made explicit to their matches.</li>
           </ul>
         </section>
