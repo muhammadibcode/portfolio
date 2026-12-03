@@ -39,6 +39,10 @@ export default function CaseStudy() {
             <strong>Solution:</strong> Scout works like a matchmaker. Members say who they are and what they want, and the system evaluates compatibility across the member base, ranks the strongest candidates, and emails a small number of personalised introductions explaining why the two of them might work. Each email links through to the voting hub, a web page where members say yes or no to each introduction and can update their profile.
           </p>
           <p>
+            All screenshots on this page are taken directly from the live product. Check it out{' '}
+            <a href="https://helloscout.app" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>here</a>.
+          </p>
+          <p>
             I built it end to end as a solo founder: product strategy, UX and interface, the matching and ranking system, the AI behind every introduction, its evaluation harness, and growth.
           </p>
         </section>
