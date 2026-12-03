@@ -33,8 +33,8 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `scout-profile-editor.webp` | Scout case study | 2726×3536 (shown at 1363×1768) | The profile editor |
 | `scout-standards-calculator.webp` | Scout case study | 2726×3514 (shown at 1363×1757) | The standards calculator |
 
-The three Scout images are 2× boards on their own `#181818` ground. They use the
-`.case-image--board` modifier, which drops the grey card, padding and rounded corners.
+The Scout case study images are 2× boards on their own `#181818` ground. They sit in the
+same grey `.case-image` card as the other case studies.
 
 ### Image Tips
 

@@ -258,18 +258,6 @@ img {
   cursor: pointer;
 }
 
-/* Scout's screenshot boards carry their own #181818 ground and margins, so
-   they sit at the full width of the column with no card, padding or radius. */
-.case-image--board {
-  background-color: transparent;
-  border-radius: 0;
-  padding: 0;
-}
-
-.case-image--board img {
-  border-radius: 0;
-}
-
 .case-image-caption {
   font-size: 0.875rem;
   color: var(--color-text-tertiary);

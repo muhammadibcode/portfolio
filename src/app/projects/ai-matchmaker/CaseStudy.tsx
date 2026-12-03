@@ -20,7 +20,7 @@ export default function CaseStudy() {
           <p className="case-subtitle">AI Matchmaker</p>
         </header>
 
-        <div className="case-image case-image--board">
+        <div className="case-image">
           <img
             src="/images/scout-landing.webp"
             alt="Scout's landing page on a phone: a photo booth strip of two men, the headline gay community matchmaking in London, and a Join Scout button"
@@ -43,7 +43,7 @@ export default function CaseStudy() {
           </p>
         </section>
 
-        <div className="case-image case-image--board">
+        <div className="case-image">
           <img
             src="/images/scout-voting-hub.webp"
             alt="Scout's voting hub. A profile card labelled Most compatible, with a written note, a list of the member's criteria it meets, a message from the other man and a Match button. Beside it, a shortlist card, a sheet for sending a message after saying yes, and a match screen."
@@ -55,7 +55,7 @@ export default function CaseStudy() {
           <p className="case-image-caption">Users see the reasoning for why a match has been recommended, and make decisions on them, in the voting hub.</p>
         </div>
 
-        <div className="case-image case-image--board">
+        <div className="case-image">
           <img
             src="/images/scout-profile-editor.webp"
             alt="Scout's profile editor. Six photos and a progress bar. A ranked list of what the member wants, split into Most important and Nice to have. A sheet for keeping one item private. A section showing how the matchmaker reads him, with items he has kept private."
@@ -77,7 +77,7 @@ export default function CaseStudy() {
           </ul>
         </section>
 
-        <div className="case-image case-image--board">
+        <div className="case-image">
           <img
             src="/images/scout-standards-calculator.webp"
             alt="The standards calculator. A form of preference sliders. A result showing that 5.0% of gay men in London meet the chosen standards, with the cost of each requirement. A Manchester result with a waitlist form."
