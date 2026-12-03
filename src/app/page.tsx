@@ -39,7 +39,7 @@ export default function Home() {
               <a href="https://shroomyapp.com/" target="_blank" rel="noopener noreferrer">Shroomy</a>
               <span className="experience-role"> — Solo Founder</span>
             </div>
-            <div className="experience-dates">Oct 2024 – May 2026</div>
+            <div className="experience-dates">Oct 2024 – Mar 2026</div>
           </div>
           
           <div className="experience-item">
