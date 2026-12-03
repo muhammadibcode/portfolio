@@ -5,7 +5,7 @@ import CaseStudy from './CaseStudy'
 // Crawlers are still allowed to reach it (see robots.ts) so they can read this
 // directive, and it is excluded from sitemap.ts.
 export const metadata: Metadata = {
-  title: 'AI Matchmaker',
+  title: 'Scout',
   robots: {
     index: false,
     noimageindex: true,

@@ -13,7 +13,7 @@ export default function Home() {
         
         <p className="intro">
   I'm currently a staff product manager on new ventures at{' '}
-  <strong>Depop</strong>, and building an <strong>AI Matchmaker</strong> as a solo founder. Before that I founded <strong>Shroomy</strong> and led the core experience product team at <strong>Bumble</strong>
+  <strong>Depop</strong>, and building <strong>Scout</strong> as a solo founder. Before that I founded <strong>Shroomy</strong> and led the core experience product team at <strong>Bumble</strong>
 </p>
         {/* Experience */}
         <h2 className="section-title">Experience</h2>
@@ -28,7 +28,7 @@ export default function Home() {
 
           <div className="experience-item">
             <div>
-              <Link href="/projects/ai-matchmaker">AI Matchmaker</Link>
+              <a href="https://helloscout.app" target="_blank" rel="noopener noreferrer">Scout</a>
               <span className="experience-role"> — Solo Founder</span>
             </div>
             <div className="experience-dates">Dec 2025 – Present</div>
@@ -66,11 +66,11 @@ export default function Home() {
             <div className="project-image-wrapper">
               <img
                 src="/images/ai-matchmaker-overview.webp"
-                alt="Matchmaking app showing a member profile and the interest confirmation screen"
+                alt="Scout introduction showing a member's shortlist and the written reason for the match"
               />
             </div>
-            <h3 className="project-title">AI Matchmaker</h3>
-            <p className="project-meta">Solo Founder · Live</p>
+            <h3 className="project-title">Scout</h3>
+            <p className="project-meta">AI Matchmaker · Live</p>
           </Link>
 
           <Link href="/projects/shroomy" className="project-card">

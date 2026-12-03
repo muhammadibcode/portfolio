@@ -28,10 +28,10 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `bumble-analysis.png` | Case study | 1200×auto | Voting behavior analysis from your strategy doc |
 | `bumble-strategy.png` | Case study | 1200×auto | Above/below fold strategy visual |
 | `bumble-features.png` | Case study | 1200×auto | Interest badges, Spotify integration |
-| `ai-matchmaker-overview.webp` | Homepage card + case study | 1200×auto | Landing page / core proposition |
-| `profile-editor.webp` | AI Matchmaker case study | 1200×auto | Profile inputs |
-| `match-introduction.webp` | AI Matchmaker case study | 1200×auto | Weekly introduction email |
-| `standards-calculator.webp` | AI Matchmaker case study | 1200×auto | Shareable standards calculator |
+| `ai-matchmaker-overview.webp` | Homepage card + case study | 1200×auto | Shortlist and introduction / core proposition |
+| `profile-editor.webp` | Scout case study | 1200×auto | Profile inputs |
+| `match-introduction.webp` | Scout case study | 1200×auto | Weekly introduction email |
+| `standards-calculator.webp` | Scout case study | 1200×auto | Shareable standards calculator |
 
 ### Image Tips
 
@@ -121,11 +121,11 @@ The site is indexable by default (`robots: { index: true, follow: true }` in
   for its four screenshots, and permanently redirects the old `/projects/boyfriend` URL.
 
 `ai-matchmaker-overview.webp` is also used on the homepage card, which is indexable. The
-image itself carries product branding; that is a deliberate choice. The mitigations are
-that the surrounding HTML never names the product — the card's alt text is generic — and
-`vercel.json` serves the image with `X-Robots-Tag: noindex, noimageindex` so it stays out
-of image search. Keep the alt text generic if you edit that card. The other three
-screenshots are referenced only from the noindexed route.
+homepage now names the product: the experience list links to https://helloscout.app and
+the project card is titled Scout. `vercel.json` still serves the image with
+`X-Robots-Tag: noindex, noimageindex` so it stays out of image search, and the case study
+route itself is still noindexed. The other three screenshots are referenced only from the
+noindexed route.
 
 ## Notes
 
