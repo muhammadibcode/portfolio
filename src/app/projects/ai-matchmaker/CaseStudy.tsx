@@ -108,7 +108,7 @@ export default function CaseStudy() {
         <section className="case-section">
           <h2>Outcome</h2>
           <ul>
-            <li>800 weekly active users</li>
+            <li>1,800 active users</li>
             <li>80% W4 retention</li>
             <li>10× the industry benchmark for matches per vote</li>
             <li>AI-generated match reasoning improved from 35% to 70% passing quality checks</li>
