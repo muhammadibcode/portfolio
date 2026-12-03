@@ -22,13 +22,13 @@ export default function CaseStudy() {
 
         <div className="case-image case-image--board">
           <img
-            src="/images/scout-voting-hub.webp"
-            alt="Scout's voting hub. A profile card labelled Most compatible, with a written note, a list of the member's criteria it meets, a message from the other man and a Match button. Beside it, a shortlist card, a sheet for sending a message after saying yes, and a match screen."
-            width={1363}
-            height={1768}
-            onClick={() => setLightboxSrc('/images/scout-voting-hub.webp')}
+            src="/images/scout-landing.webp"
+            alt="Scout's landing page on a phone: a photo booth strip of two men, the headline gay community matchmaking in London, and a Join Scout button"
+            width={1600}
+            height={1080}
+            onClick={() => setLightboxSrc('/images/scout-landing.webp')}
           />
-          <p className="case-image-caption">Users see the reasoning for why a match has been recommended, and make decisions on them, in the voting hub.</p>
+          <p className="case-image-caption">A matchmaking service, not a feed to browse</p>
         </div>
 
         <section className="case-section">
@@ -42,6 +42,18 @@ export default function CaseStudy() {
             I built it end to end as a solo founder: product strategy, UX and interface, the matching and ranking system, the AI behind every introduction, its evaluation harness, and growth.
           </p>
         </section>
+
+        <div className="case-image case-image--board">
+          <img
+            src="/images/scout-voting-hub.webp"
+            alt="Scout's voting hub. A profile card labelled Most compatible, with a written note, a list of the member's criteria it meets, a message from the other man and a Match button. Beside it, a shortlist card, a sheet for sending a message after saying yes, and a match screen."
+            width={1363}
+            height={1768}
+            loading="lazy"
+            onClick={() => setLightboxSrc('/images/scout-voting-hub.webp')}
+          />
+          <p className="case-image-caption">Users see the reasoning for why a match has been recommended, and make decisions on them, in the voting hub.</p>
+        </div>
 
         <div className="case-image case-image--board">
           <img
