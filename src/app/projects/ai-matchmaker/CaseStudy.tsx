@@ -28,8 +28,7 @@ export default function CaseStudy() {
             height={1768}
             onClick={() => setLightboxSrc('/images/scout-voting-hub.webp')}
           />
-          <p className="case-image-caption">The voting hub: one man at a time, each with the reasoning behind him.</p>
-          <p className="case-image-caption">The people shown are AI-generated and the profiles are fictional. No real members appear.</p>
+          <p className="case-image-caption">Users see the reasoning for why a match has been recommended, and make decisions on them, in the voting hub.</p>
         </div>
 
         <section className="case-section">
@@ -53,15 +52,17 @@ export default function CaseStudy() {
             loading="lazy"
             onClick={() => setLightboxSrc('/images/scout-profile-editor.webp')}
           />
-          <p className="case-image-caption">Members rank what matters, and see and control what the matchmaker has learned about them.</p>
+          <p className="case-image-caption">Members rank what matters, and can see and control what the matchmaker has learned about them.</p>
         </div>
 
         <section className="case-section">
           <h2>Rich inputs, not swipes</h2>
           <ul>
-            <li>Members write about themselves in their own words: their interests and values, and what they actually want from a relationship.</li>
-            <li>A short quiz builds on those answers, and friends can add their own description of a member — signal people rarely write about themselves.</li>
-            <li>None of it is shown verbatim. It exists so the system has enough to make a real compatibility judgement instead of ranking on photos and filters.</li>
+            <li>Members describe themselves and who they are looking for in their own words, by typing or in a short chat that asks follow-up questions.</li>
+            <li>They rank what they want in a partner. The top three count most when Scout chooses who to introduce, and nothing is a hard filter.</li>
+            <li>Friends can describe a member too — signal people rarely write about themselves. The member reads it first and decides whether it is used.</li>
+            <li>None of this is shown as a profile to browse. The matchmaker uses it to judge compatibility and to write each introduction. Other members see photos, name, age and job, plus that written introduction.</li>
+            <li>Members can read how the matchmaker understands them, correct it, and keep any detail private or remove it. A private detail still informs matching but is never mentioned to anyone else.</li>
           </ul>
         </section>
 
@@ -82,18 +83,16 @@ export default function CaseStudy() {
           <ul>
             <li>There is no feed. Once a week Scout decides who a member should meet and sends the introduction by email.</li>
             <li>Each one is written for its recipient: what this person is like, and the specific reason the two of them were put together.</li>
-            <li>Members can answer from the email, or in the voting hub: a web page that shows the introduction and the shortlist one card at a time.</li>
-            <li>A yes is shown to the other man. A no never is.</li>
-            <li>Because every candidate is chosen rather than served up, a far higher share of votes turn into real matches.</li>
+            <li>The email is the user's weekly entry point into the voting hub.</li>
           </ul>
         </section>
 
         <section className="case-section">
           <h2>Making AI quality measurable</h2>
           <ul>
-            <li>The reasoning in every introduction is generated, so its quality is the product rather than a feature of it.</li>
-            <li>I built an evaluation system to measure it: automated checks for factual and formatting failures, an LLM-as-judge scoring the reasoning against a rubric, and a sampled human review to keep the judge honest.</li>
-            <li>Every prompt and model change runs against the same set before it ships, so quality is a number I can move rather than a thing I hope for.</li>
+            <li>Every introduction comes with a written reason, and an AI writes it. That reasoning is the product: if it is vague or gets a fact wrong, the introduction does not land.</li>
+            <li>So I built a way to measure it. Automatic checks catch problems with wording, length and banned content. A second AI model, separate from the one that wrote the reasoning, checks each claim against what the two members actually said. A further check rates whether it gives the reader a real reason to be interested.</li>
+            <li>Reasoning I disagree with becomes a test case, and every change to the AI is run against the same set of real introductions before it ships. Quality is now a number I can track and improve: the share passing quality checks rose from 35% to 70%.</li>
           </ul>
         </section>
 
