@@ -18,7 +18,7 @@
       ]
     },
     {
-      "source": "/images/scout-(voting-hub|emails|profile-editor|unlock-admirer|standards-calculator).webp",
+      "source": "/images/scout-(landing|voting-hub|emails|profile-editor|unlock-admirer|standards-calculator).webp",
       "headers": [
         {
           "key": "X-Robots-Tag",

@@ -28,7 +28,8 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `bumble-analysis.png` | Case study | 1200×auto | Voting behavior analysis from your strategy doc |
 | `bumble-strategy.png` | Case study | 1200×auto | Above/below fold strategy visual |
 | `bumble-features.png` | Case study | 1200×auto | Interest badges, Spotify integration |
-| `scout-voting-hub.webp` | Homepage card + Scout case study (hero) | 2726×3536 (shown at 1363×1768) | The voting hub |
+| `scout-landing.webp` | Homepage card | 1600×1080 | Scout landing page on a phone |
+| `scout-voting-hub.webp` | Scout case study (hero) | 2726×3536 (shown at 1363×1768) | The voting hub |
 | `scout-profile-editor.webp` | Scout case study | 2726×3536 (shown at 1363×1768) | The profile editor |
 | `scout-standards-calculator.webp` | Scout case study | 2726×3514 (shown at 1363×1757) | The standards calculator |
 
@@ -120,13 +121,13 @@ The site is indexable by default (`robots: { index: true, follow: true }` in
 - It is left out of `sitemap.ts`, and `robots.ts` disallows nothing — crawlers must be
   able to fetch the page to read the noindex.
 - `vercel.json` adds an `X-Robots-Tag: noindex, noimageindex` header for that route and
-  for its three screenshots, and permanently redirects the old `/projects/boyfriend` URL.
+  for its three screenshots and the homepage card image, and permanently redirects the old `/projects/boyfriend` URL.
 
-`scout-voting-hub.webp` is also used on the homepage card, which is indexable. The
+`scout-landing.webp` is used on the homepage card, which is indexable. The
 homepage now names the product: the experience list links to https://helloscout.app and
 the project card is titled Scout. `vercel.json` still serves the image with
 `X-Robots-Tag: noindex, noimageindex` so it stays out of image search, and the case study
-route itself is still noindexed. The other two screenshots are referenced only from the
+route itself is still noindexed. The three case study screenshots are referenced only from the
 noindexed route.
 
 ## Notes
