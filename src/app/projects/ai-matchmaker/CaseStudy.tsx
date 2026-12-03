@@ -52,7 +52,7 @@ export default function CaseStudy() {
             loading="lazy"
             onClick={() => setLightboxSrc('/images/scout-voting-hub.webp')}
           />
-          <p className="case-image-caption">Users see the reasoning for why a match has been recommended, and make decisions on them, in the voting hub.</p>
+          <p className="case-image-caption">The voting hub: Here users can browse matches, see why they’ve been recommended, and express their interest.</p>
         </div>
 
         <div className="case-image">
@@ -64,11 +64,11 @@ export default function CaseStudy() {
             loading="lazy"
             onClick={() => setLightboxSrc('/images/scout-profile-editor.webp')}
           />
-          <p className="case-image-caption">Members rank what matters, and can see and control what the matchmaker has learned about them.</p>
+          <p className="case-image-caption">The profile editor: Here members can express who they are and what they’re looking for in a match, and control what can be shared explicitly.</p>
         </div>
 
         <section className="case-section">
-          <h2>Rich inputs, not swipes</h2>
+          <h2>Understanding each member</h2>
           <ul>
             <li>Scout doesn't use fixed profiles. Instead the AI collects data on a user and organises it, and then uses this to determine who to match with whom, and to express the reason for the match.</li>
             <li>I use evals to keep an eye on the quality and accuracy of expressed reasons for a match.</li>
