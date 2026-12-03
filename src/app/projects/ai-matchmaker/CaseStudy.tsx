@@ -23,7 +23,7 @@ export default function CaseStudy() {
         <div className="case-image">
           <img
             src="/images/ai-matchmaker-overview.webp"
-            alt="Scout introduction showing a member's shortlist, the most compatible profile, the written reason for the match, and interested or not for me buttons"
+            alt="Scout landing page, a member's shortlist with the most compatible profile, and the written reason for the match with interested or not for me buttons"
             onClick={() => setLightboxSrc('/images/ai-matchmaker-overview.webp')}
           />
           <p className="case-image-caption">A matchmaking service, not a feed to browse</p>

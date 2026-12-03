@@ -66,7 +66,7 @@ export default function Home() {
             <div className="project-image-wrapper">
               <img
                 src="/images/ai-matchmaker-overview.webp"
-                alt="Scout introduction showing a member's shortlist and the written reason for the match"
+                alt="Scout landing page, a member's shortlist, and the written reason for the match"
               />
             </div>
             <h3 className="project-title">Scout</h3>

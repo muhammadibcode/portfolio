@@ -28,7 +28,7 @@ The portfolio is ready to go—you just need to add your images to the `/public/
 | `bumble-analysis.png` | Case study | 1200×auto | Voting behavior analysis from your strategy doc |
 | `bumble-strategy.png` | Case study | 1200×auto | Above/below fold strategy visual |
 | `bumble-features.png` | Case study | 1200×auto | Interest badges, Spotify integration |
-| `ai-matchmaker-overview.webp` | Homepage card + case study | 1200×auto | Shortlist and introduction / core proposition |
+| `ai-matchmaker-overview.webp` | Homepage card + case study | 1200×auto | Landing page, shortlist and introduction / core proposition |
 | `profile-editor.webp` | Scout case study | 1200×auto | Profile inputs |
 | `match-introduction.webp` | Scout case study | 1200×auto | Weekly introduction email |
 | `standards-calculator.webp` | Scout case study | 1200×auto | Shareable standards calculator |
