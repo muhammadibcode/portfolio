@@ -79,11 +79,6 @@ img {
   margin-bottom: var(--spacing-md);
 }
 
-.intro strong {
-  color: var(--color-text);
-  font-weight: 400;
-}
-
 .section-title {
   font-size: 0.875rem;
   font-weight: 400;

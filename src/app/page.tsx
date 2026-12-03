@@ -12,7 +12,7 @@ export default function Home() {
         </p>
         
         <p className="intro">
-          I'm currently a staff product manager on new ventures at <strong>Depop</strong> and building <strong>Scout</strong> as a solo founder. Before that I founded <strong>Shroomy</strong> and led the core experience product team at <strong>Bumble</strong>.
+          I'm currently a staff product manager on new ventures at Depop and building Scout as a solo founder. Before that I founded Shroomy and led the core experience product team at Bumble.
         </p>
 
         {/* Experience */}
