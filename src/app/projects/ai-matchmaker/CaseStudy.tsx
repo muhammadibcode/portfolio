@@ -28,7 +28,7 @@ export default function CaseStudy() {
             height={1080}
             onClick={() => setLightboxSrc('/images/scout-landing.webp')}
           />
-          <p className="case-image-caption">A matchmaking service, not a feed to browse</p>
+          <p className="case-image-caption">Scout landing page</p>
         </div>
 
         <section className="case-section">
